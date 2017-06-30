@@ -11,4 +11,4 @@ conjunction with the Powershell ISE in order to create shortcuts for placing cus
 order to make use of the `.snippets.ps1xml` files, they must be placed in the `%USERPROFILE%\Documents\WindowsPowerShell\Snippets`
 directory of the system on which you are using the Powershell ISE.  
 
-Documentation for the code snips included in this repository can be found in the [README.md](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md) file within the repository.  Additionally you may find the Updates page of this wiki to be helpful in locating recently updated files and new additions to this repository.
+Documentation for the code snips included in this repository can be found in the [README.md](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md) file within the repository.  Additionally you may find the [Updates](https://github.com/ggreenjr/PowerShell-Snippets/wiki/Updates) page of this wiki to be helpful in locating recently updated files and new additions to this repository.
