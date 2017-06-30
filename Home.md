@@ -1,4 +1,14 @@
 # PowerShell-Snippets
-This repository has been created in order to store and share Powershell code snippets that I have come across, written and had shared with me while working on multiple Powershell projects throughout my IT career.  Documentation for the repository over all and each specific code snip included in it can be found in [README.md](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md) within the repository.  I welcome any feedback, suggestions or questions you might have regarding any of the code I have posted here.
+## Summary:
 
-Thanks!
+The files found in this repository and outlined in this document are snippets of PowerShell code that I have found to be
+useful for various reasons across multiple PowerShell scripting projects.  Some of these I have found to be useful as pieces of code
+in scripts I was working on (either directly as written or built in as functions to call later on), some I have found to be more 
+useful as functions in my PowerShell profile to perform certain tasks on an as needed basis, and others I have found useful in both of
+the aforementioned scenarios.  For each snippet of code, there should be two files in the repository, a `.ps1` file and a 
+`.snippets.ps1xml` file.  The `.ps1` files are Powershell files containing the code snips.  The `.snippets.ps1xml` files are used in
+conjunction with the Powershell ISE in order to create shortcuts for placing custom code into the scripts you are working on.  In 
+order to make use of the `.snippets.ps1xml` files, they must be placed in the `%USERPROFILE%\Documents\WindowsPowerShell\Snippets`
+directory of the system on which you are using the Powershell ISE.  
+
+Documentation for the code snips included in this repository can be found in the [README.md](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md) file within the repository.  Additionally you may find the Updates page of this wiki to be helpful in locating recently updated files and new additions to this repository.
