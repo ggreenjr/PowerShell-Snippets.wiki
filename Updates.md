@@ -10,6 +10,7 @@ browsing the repository.  Added the Exchange Powershell snippets specified in do
 [ExchPowershell-Database_Path](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchpowershell-database_path "ExchPowershell-Database_Path Documentation")  
 [ExchPowershell-Database_Whitespace](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchpowershell-database_whitespace "ExchPowershell-Database_Whitespace Documentation")  
 
+
 ### June 29, 2017 - Repository Created
 
 Created and uploaded the first five snippets to this repository as `.ps1` files and `.snippets.ps1xml` files.  Links to the initial five snippets are provided below and will take you directly to the appropriate documentation for the respective snippet:
