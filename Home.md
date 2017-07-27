@@ -12,3 +12,8 @@ order to make use of the `.snippets.ps1xml` files, they must be placed in the `%
 directory of the system on which you are using the Powershell ISE.  
 
 Documentation for the code snips included in this repository can be found in the [README.md](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md) file within the repository.  Additionally you may find the [Updates](https://github.com/ggreenjr/PowerShell-Snippets/wiki/Updates) page of this wiki to be helpful in locating recently updated files and new additions to this repository.
+
+I thank you for your time and interest in this repository, and I hope that you will find the code contained within it to be as interesting and helpful as I have.
+
+Sincerely,
+Glen
