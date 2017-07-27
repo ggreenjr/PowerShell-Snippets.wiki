@@ -15,5 +15,5 @@ Documentation for the code snips included in this repository can be found in the
 
 I thank you for your time and interest in this repository, and I hope that you will find the code contained within it to be as interesting and helpful as I have.
 
-Sincerely,
+Sincerely,  
 Glen
