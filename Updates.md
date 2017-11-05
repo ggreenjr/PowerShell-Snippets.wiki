@@ -14,8 +14,6 @@ Updated the snippets specified in the documentation below:
 Added the snippets specified in documentation below:  
 [ADPS-Test_Credential](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#adps-test_credential "ADPS-Test_Credential Documentation")  
 [ADPS-Credential_Verify](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#adps-credential_verify "ADPS-Credential_Verify Documentation")  
-[ExchPS-Connect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-connect_server "ExchPS-Connect_Server Documentation")  
-[ExchPS-Disconnect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-disconnect_server "ExchPS-Disconnect_Server Documentation")  
 [ExchPS-Database_Info](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-database_info "ExchPS-Database_Info Documentation")  
 
 Removed the snippets specified below:  
