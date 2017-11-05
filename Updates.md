@@ -2,7 +2,7 @@
 
 Updated code in existing snippets to function more effectively. Combined snippets that were pulling similar information. Added new snippets and removed obsolete snippets.  
 
-Updated the snippets specified in the documentation below:
+Updated the snippets specified in the documentation below:  
 [PS-Script_Documentation](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-script_documentation "PS-Script_Documentation")  
 [PS-Verify_Admin](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-verify_admin "PS-Verify_Admin")  
 [PS-Custom_Object](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-custom_object "PS-Custom_Object")  
