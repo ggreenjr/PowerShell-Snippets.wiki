@@ -22,10 +22,10 @@ Added the snippets specified in documentation below:
 [ExchPS-Database_Info](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-database_info "ExchPS-Database_Info Documentation")  
 
 Removed the snippets specified below:  
-ExchPowershell-OneConnect_Server - Now `ExchPS-Connect_Server`
-ExchPowershell-OneDisconnect_Server - Now `ExchPS-Disconnect_Server`
-ExchPowershell-Database_Path - Now `ExchPS-Database_Info`
-ExchPowershell-Database_Whitespace - Now `ExchPS-Database_Info`
+ExchPowershell-OneConnect_Server - Now `ExchPS-Connect_Server`  
+ExchPowershell-OneDisconnect_Server - Now `ExchPS-Disconnect_Server`  
+ExchPowershell-Database_Path - Now `ExchPS-Database_Info`  
+ExchPowershell-Database_Whitespace - Now `ExchPS-Database_Info`  
 
 ### July 3, 2017 - Repository Reorganization and Exchange Snippets Added
 
