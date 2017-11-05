@@ -1,10 +1,8 @@
 ### November 4, 2017 - Existing Snippet Consolidation, New Snippets Added
 
-Updated code in existing snippets to function more effectively.  Combined snippets that were pulling similar information.  
-Added new snippets and removed obsolete snippets.  
+Updated code in existing snippets to function more effectively. Combined snippets that were pulling similar information. Added new snippets and removed obsolete snippets.  
 
 Updated the snippets specified in the documentation below:
-
 [PS-Script_Documentation](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-script_documentation "PS-Script_Documentation")  
 [PS-Verify_Admin](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-verify_admin "PS-Verify_Admin")  
 [PS-Custom_Object](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#ps-custom_object "PS-Custom_Object")  
@@ -14,7 +12,6 @@ Updated the snippets specified in the documentation below:
 [ExchPS-Disconnect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-disconnect_server "ExchPS-Disconnect_Server Documentation")  
 
 Added the snippets specified in documentation below:  
-
 [ADPS-Test_Credential](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#adps-test_credential "ADPS-Test_Credential Documentation")  
 [ADPS-Credential_Verify](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#adps-credential_verify "ADPS-Credential_Verify Documentation")  
 [ExchPS-Connect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchps-connect_server "ExchPS-Connect_Server Documentation")  
@@ -30,8 +27,9 @@ ExchPowershell-Database_Whitespace - Now `ExchPS-Database_Info`
 ### July 3, 2017 - Repository Reorganization and Exchange Snippets Added
 
 Divided code folders into 'PS-Code' and 'ISE-Snippet' sub-folders in order to assist in locating the desired files when
-browsing the repository.  Added the Exchange Powershell snippets specified in documentation links below:
+browsing the repository.  
 
+Added the Exchange Powershell snippets specified in documentation links below:
 [ExchPowershell-Connect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchpowershell-connect_server "ExchPowershell-Connect_Server Documentation")  
 [ExchPowershell-Disconnect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchpowershell-disconnect_server "ExchPowershell-Disconnect_Server Documentation")  
 [ExchPowershell-OneConnect_Server](https://github.com/ggreenjr/PowerShell-Snippets/blob/master/README.md#exchpowershell-oneconnect_server "ExchPowershell-OneConnect_Server Documentation")  
